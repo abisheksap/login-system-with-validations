@@ -1,0 +1,14 @@
+E:\ondrive\OneDrive\Desktop\LoginSystem\bin\Debug\LoginSystem.exe.config
+E:\ondrive\OneDrive\Desktop\LoginSystem\bin\Debug\LoginSystem.exe
+E:\ondrive\OneDrive\Desktop\LoginSystem\bin\Debug\LoginSystem.pdb
+E:\ondrive\OneDrive\Desktop\LoginSystem\obj\Debug\LoginSystem.csproj.AssemblyReference.cache
+E:\ondrive\OneDrive\Desktop\LoginSystem\obj\Debug\LoginSystem.csproj.CoreCompileInputs.cache
+E:\ondrive\OneDrive\Desktop\LoginSystem\obj\Debug\LoginSystem.exe
+E:\ondrive\OneDrive\Desktop\LoginSystem\obj\Debug\LoginSystem.pdb
+D:\bj19lk\!_BINOD\LoginSystem\bin\Debug\LoginSystem.exe.config
+D:\bj19lk\!_BINOD\LoginSystem\bin\Debug\LoginSystem.exe
+D:\bj19lk\!_BINOD\LoginSystem\bin\Debug\LoginSystem.pdb
+D:\bj19lk\!_BINOD\LoginSystem\obj\Debug\LoginSystem.csproj.AssemblyReference.cache
+D:\bj19lk\!_BINOD\LoginSystem\obj\Debug\LoginSystem.csproj.CoreCompileInputs.cache
+D:\bj19lk\!_BINOD\LoginSystem\obj\Debug\LoginSystem.exe
+D:\bj19lk\!_BINOD\LoginSystem\obj\Debug\LoginSystem.pdb
